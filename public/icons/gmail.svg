@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+  <path
+    fill="#ffffff"
+    d="M6 14
+       L24 26
+       L42 14
+       V36
+       H35
+       V22
+       L24 30
+       L13 22
+       V36
+       H6
+       Z"
+  />
+</svg>
